@@ -2,7 +2,7 @@
 <h1>Hi 👋, I'm Amir Aghajani</h1>
 <h2>Software Engineer and Web Development Coach <br></h2> 
 <h3> Passionate about understanding the structure of technology, I strive to make the best use of available tools. As an introverted, intellectual, and constructive individual, I’m always looking to build impactful solutions in the world of web development.</h3> </div>
-<br>- 🔭 I’m currently working on (https://karjoo.plus/)<br>- 🧑‍🏫 I also coach aspiring developers in modern web technologies (https://github.com/rahkar-education)<br>- 📫 Reach me at <a href="mailto:amir.aghajani1377@gmail.com"><strong>amir.aghajani1377@gmail.com</strong></a>
+<br>- 🧑‍🏫 I also coach aspiring developers in modern web technologies (https://github.com/rahkar-education)<br>- 📫 Reach me at <a href="mailto:amir.aghajani1377@gmail.com"><strong>amir.aghajani1377@gmail.com</strong></a>
 <br>- 📄 Discover more about my experiences on my <a href="https://aghatech.ir/" target="_blank"><strong>Portfolio</strong></a><br>
 
 <br>
