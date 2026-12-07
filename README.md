@@ -66,8 +66,6 @@ A lightweight JavaScript/TypeScript utility for converting Persian numerals into
 - Lightweight (\~1 KB).
 - Compatible with browser and Node.js environments.
 
-
-
 #### [React LocalStorage Hook](https://github.com/AmirAghajani98/react-localstorage-hook)
 
 A custom React hook for managing browser localStorage with expiration support.
@@ -77,8 +75,6 @@ A custom React hook for managing browser localStorage with expiration support.
 - TypeScript support.
 - Next.js / SSR compatibility.
 - Optional data encryption.
-
-
 
 ---
 
@@ -107,33 +103,25 @@ Interested in technical leadership, engineering workflows, code quality, problem
 ### Frontend Development
 
 \<div align="left">
-
-\<img src="[https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,sass](https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,sass)" alt="Frontend Technologies"/>
-
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,sass](https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,sass)" alt="Frontend Technologies"/>
 \</div>
 
 ### State Management & Data
 
 \<div align="left">
-
-\<img src="[https://skillicons.dev/icons?i=graphql,apollo](https://skillicons.dev/icons?i=graphql,apollo)" alt="Data Technologies"/>
-
+&#x20; \<img src="[https://skillicons.dev/icons?i=graphql,apollo](https://skillicons.dev/icons?i=graphql,apollo)" alt="Data Technologies"/>
 \</div>
 
 ### CMS & Backend
 
 \<div align="left">
-
-\<img src="[https://skillicons.dev/icons?i=wordpress,php,mysql](https://skillicons.dev/icons?i=wordpress,php,mysql)" alt="CMS and Backend Technologies"/>
-
+&#x20; \<img src="[https://skillicons.dev/icons?i=wordpress,php,mysql](https://skillicons.dev/icons?i=wordpress,php,mysql)" alt="CMS and Backend Technologies"/>
 \</div>
 
 ### Tools & Development Workflow
 
 \<div align="left">
-
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webpack](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webpack)" alt="Development Tools"/>
-
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webpack](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,webpack)" alt="Development Tools"/>
 \</div>
 
 ---
@@ -187,15 +175,17 @@ Interested in technical leadership, engineering workflows, code quality, problem
 
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/amir-aghajani/](https://www.linkedin.com/in/amir-aghajani/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Amir%20Aghajani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Amir%20Aghajani-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
+\<a href="[https://www.linkedin.com/in/amir-aghajani/](https://www.linkedin.com/in/amir-aghajani/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Amir%20Aghajani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Amir%20Aghajani-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
 
 \<a href="[https://www.instagram.com/amiir_aghajani98/](https://www.instagram.com/amiir_aghajani98/)">   \<img src="[https://img.shields.io/badge/Instagram-amiir__aghajani98-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-amiir__aghajani98-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/> \</a>
 
-\<a href="[https://aghatech.ir/](https://aghatech.ir/)">   \<img src="[https://img.shields.io/badge/Website-AghaTech-111827?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-AghaTech-111827?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/> \</a>
+\<a href="[https://aghatech.ir/](https://aghatech.ir/)">
+&#x20; \<img src="[https://img.shields.io/badge/Website-AghaTech-111827?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-AghaTech-111827?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+\</a>
 
-\<a href="mailto\:amir.aghajani1377\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+\<a href="mailto\:amir.aghajani1377\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+\</a>
 
 \<br/>\<br/>
 
